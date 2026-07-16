@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог профессиональной косметики Альганика для лица, тела и SPA-процедур.">
+  <title>Каталог — Альганика</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="catalog">
+  <svg class="icon-sprite" aria-hidden="true">
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="icon-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 5.7a5.5 5.5 0 0 0-7.8 0L12 6.8l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 22l8.8-8.5a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+    <symbol id="icon-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3" cy="6" r="1"/><circle cx="3" cy="12" r="1"/><circle cx="3" cy="18" r="1"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="icon-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+    <symbol id="icon-sparkle" viewBox="0 0 24 24"><path d="m12 2 1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8L12 2Z"/><path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></symbol>
+    <symbol id="icon-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="icon-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </svg>
+
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="На главную"><img src="assets/alganika.svg" alt="Альганика"></a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="catalog.html" aria-current="page">Каталог</a><a href="#" data-noop>Протоколы</a><a href="#" data-noop>Обучение</a><a href="#" data-noop>О бренде</a><a href="#" data-noop>Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <input class="search-input" aria-label="Поиск" placeholder="Найти средство" hidden>
+      <button type="button" data-search-toggle aria-label="Поиск"><svg><use href="#icon-search"></use></svg></button>
+      <button type="button" aria-label="Профиль"><svg><use href="#icon-user"></use></svg></button>
+      <button type="button" class="cart-button" aria-label="Корзина, товаров: 0"><svg><use href="#icon-bag"></use></svg><span>0</span></button>
+    </div>
+  </header>
+
+  <main class="catalog page-shell">
+    <div class="catalog-title"><p class="overline">Профессиональный уход</p><h1>Каталог</h1></div>
+    <div class="category-tabs" data-category-tabs>
+      <button type="button" class="active" data-filter="Увлажнение">Увлажнение</button>
+      <button type="button" data-filter="Лифтинг">Лифтинг</button>
+      <button type="button" data-filter="Массаж">Массаж</button>
+      <button type="button" data-filter="Контуры тела">Контуры тела</button>
+      <button type="button" data-filter="Восстановление">Восстановление</button>
+    </div>
+    <div class="catalog-body">
+      <aside class="filters">
+        <div class="protocol-card"><svg><use href="#icon-sparkle"></use></svg><strong>Подбор по протоколу</strong><p>Ответьте на вопросы — получите готовую программу.</p><button type="button">Начать подбор <svg><use href="#icon-arrow"></use></svg></button></div>
+        <div class="filter-group"><h3>Результат</h3>
+          <label><input type="checkbox" value="Увлажнение" checked><span>Увлажнение</span></label>
+          <label><input type="checkbox" value="Питание"><span>Питание</span></label>
+          <label><input type="checkbox" value="Лифтинг"><span>Лифтинг</span></label>
+          <label><input type="checkbox" value="Контуры тела"><span>Контуры тела</span></label>
+          <label><input type="checkbox" value="Восстановление"><span>Восстановление</span></label>
+        </div>
+        <div class="filter-group"><h3>Зона применения</h3>
+          <label><input type="checkbox" value="Лицо"><span>Лицо</span></label><label><input type="checkbox" value="Тело"><span>Тело</span></label><label><input type="checkbox" value="Волосы"><span>Волосы</span></label>
+        </div>
+        <div class="filter-group"><h3>Тип средства</h3>
+          <label><input type="checkbox" value="Кремы и баттеры"><span>Кремы и баттеры</span></label><label><input type="checkbox" value="Гели"><span>Гели</span></label><label><input type="checkbox" value="Маски"><span>Маски</span></label><label><input type="checkbox" value="Масла"><span>Масла</span></label><label><input type="checkbox" value="Скрабы"><span>Скрабы</span></label>
+        </div>
+      </aside>
+
+      <section class="catalog-results">
+        <div class="results-top">
+          <span>Найдено <b data-result-count>6</b> средств</span>
+          <div class="selected-filters" data-selected-filters></div>
+          <select aria-label="Сортировка"><option>Сначала популярные</option><option>По цене</option><option>Новинки</option></select>
+          <button type="button" data-view="grid" aria-label="Сетка"><svg><use href="#icon-sliders"></use></svg></button>
+          <button type="button" data-view="list" aria-label="Список"><svg><use href="#icon-list"></use></svg></button>
+        </div>
+        <div class="product-grid grid" data-product-grid>
+          <article class="product-card" data-tags="Массаж,Питание" data-product-name="Баттер с маслом жожоба и авокадо">
+            <button type="button" class="heart" data-like aria-label="Добавить в избранное"><svg><use href="#icon-heart"></use></svg></button><a class="product-photo" href="product.html"><img src="assets/product-443.jpg" alt="Баттер с маслом жожоба и авокадо"></a><div class="product-copy"><p class="eyebrow">Питание и мягкость кожи</p><h3>Баттер с маслом жожоба и авокадо</h3><p class="volume">200 мл</p><div class="card-bottom"><strong>1 350 ₽</strong><button type="button" class="quick-add" data-add-cart aria-label="Добавить в корзину"><svg><use href="#icon-bag"></use></svg></button></div></div>
+          </article>
+          <article class="product-card" data-tags="Массаж,Восстановление" data-product-name="Водорослевый массажный крем с хвойной пастой">
+            <button type="button" class="heart" data-like aria-label="Добавить в избранное"><svg><use href="#icon-heart"></use></svg></button><div class="product-photo"><img src="assets/product-297.jpg" alt="Водорослевый массажный крем с хвойной пастой"></div><div class="product-copy"><p class="eyebrow">Тонус и восстановление</p><h3>Водорослевый массажный крем с хвойной пастой</h3><p class="volume">500 мл</p><div class="card-bottom"><strong>1 650 ₽</strong><button type="button" class="quick-add" data-add-cart aria-label="Добавить в корзину"><svg><use href="#icon-bag"></use></svg></button></div></div>
+          </article>
+          <article class="product-card" data-tags="Массаж,Питание" data-product-name="Массажный крем с лавандой и розмарином">
+            <button type="button" class="heart" data-like aria-label="Добавить в избранное"><svg><use href="#icon-heart"></use></svg></button><div class="product-photo"><img src="assets/product-299.jpg" alt="Массажный крем с лавандой и розмарином"></div><div class="product-copy"><p class="eyebrow">Расслабление и уход</p><h3>Массажный крем с лавандой и розмарином</h3><p class="volume">500 мл</p><div class="card-bottom"><strong>1 450 ₽</strong><button type="button" class="quick-add" data-add-cart aria-label="Добавить в корзину"><svg><use href="#icon-bag"></use></svg></button></div></div>
+          </article>
+          <article class="product-card" data-tags="Питание,Восстановление" data-product-name="Баттер с комплексом натуральных масел">
+            <button type="button" class="heart" data-like aria-label="Добавить в избранное"><svg><use href="#icon-heart"></use></svg></button><div class="product-photo"><img src="assets/product-440.jpg" alt="Баттер с комплексом натуральных масел"></div><div class="product-copy"><p class="eyebrow">Интенсивное питание</p><h3>Баттер с комплексом натуральных масел</h3><p class="volume">200 мл</p><div class="card-bottom"><strong>1 290 ₽</strong><button type="button" class="quick-add" data-add-cart aria-label="Добавить в корзину"><svg><use href="#icon-bag"></use></svg></button></div></div>
+          </article>
+          <article class="product-card" data-tags="Лифтинг,Питание" data-product-name="Баттер с арганой и грецким орехом">
+            <button type="button" class="heart" data-like aria-label="Добавить в избранное"><svg><use href="#icon-heart"></use></svg></button><div class="product-photo"><img src="assets/product-442.jpg" alt="Баттер с арганой и грецким орехом"></div><div class="product-copy"><p class="eyebrow">Упругость и защита</p><h3>Баттер с арганой и грецким орехом</h3><p class="volume">200 мл</p><div class="card-bottom"><strong>1 390 ₽</strong><button type="button" class="quick-add" data-add-cart aria-label="Добавить в корзину"><svg><use href="#icon-bag"></use></svg></button></div></div>
+          </article>
+          <article class="product-card" data-tags="Контуры тела,Дренаж" data-product-name="Крем с кофеином, ламинарией и плющом">
+            <button type="button" class="heart" data-like aria-label="Добавить в избранное"><svg><use href="#icon-heart"></use></svg></button><div class="product-photo"><img src="assets/product-38.jpg" alt="Крем с кофеином, ламинарией и плющом"></div><div class="product-copy"><p class="eyebrow">Контуры тела</p><h3>Крем с кофеином, ламинарией и плющом</h3><p class="volume">250 мл</p><div class="card-bottom"><strong>1 190 ₽</strong><button type="button" class="quick-add" data-add-cart aria-label="Добавить в корзину"><svg><use href="#icon-bag"></use></svg></button></div></div>
+          </article>
+        </div>
+        <div class="protocol-strip"><div><svg><use href="#icon-sparkle"></use></svg><span><strong>Не уверены в совместимости?</strong> Соберите программу ухода под задачу клиента.</span></div><button type="button">Собрать протокол <svg><use href="#icon-arrow"></use></svg></button></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div><img src="assets/alganika.svg" alt="Альганика"><p>Профессиональная косметика для лица и тела на основе морских водорослей.</p></div>
+    <div><strong>Покупателям</strong><a href="catalog.html">Каталог</a><span>Доставка и оплата</span><span>Вопросы и ответы</span></div><div><strong>Специалистам</strong><span>Протоколы</span><span>Обучение</span><span>Партнёрство</span></div><div><strong>Контакты</strong><span>Санкт-Петербург</span><span>+7 (812) 315-46-90</span><span>spa@alganika.com</span></div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite" hidden><svg><use href="#icon-check"></use></svg><span></span></div>
+  <script src="script.js"></script>
+</body>
+</html>

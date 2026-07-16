@@ -1,388 +1,127 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Альганика — профессиональная косметика для косметологов</title>
-  <meta name="description" content="Профессиональная косметика Альганика на основе морских водорослей, российских глин и лечебных грязей. Каталог, протоколы, обучение и партнёрство.">
-  <link rel="canonical" href="https://alganika.com/">
-  <meta name="theme-color" content="#123b42">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="ru_RU">
-  <meta property="og:url" content="https://alganika.com/">
-  <meta property="og:title" content="Альганика — профессиональная косметика">
-  <meta property="og:description" content="Система профессионального ухода на основе морских водорослей, российских глин и лечебных грязей.">
-  <meta property="og:image" content="https://alganika.com/img/carusel/alginate_gel_mask.webp">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "ООО «Альганика»",
-    "url": "https://alganika.com/",
-    "logo": "https://alganika.com/img/alganika.svg",
-    "email": "spa@alganika.com",
-    "telephone": "+7-812-315-46-90",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Подъездной переулок, д. 3, помещение 1Н",
-      "addressLocality": "Санкт-Петербург",
-      "postalCode": "190013",
-      "addressCountry": "RU"
-    }
-  }
-  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Альганика — профессиональная косметика на основе морских водорослей для лица, тела и SPA-процедур.">
+  <title>Альганика — профессиональная косметика</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <a class="skip-link" href="#main">Перейти к содержимому</a>
+<body data-page="home">
+  <svg class="icon-sprite" aria-hidden="true">
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="icon-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24"><path d="M20 15a4 4 0 0 1-4 4H8l-5 3 1.5-5A8 8 0 1 1 20 15Z"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 5.7a5.5 5.5 0 0 0-7.8 0L12 6.8l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 22l8.8-8.5a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="icon-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  </svg>
 
-  <header class="header" id="top">
-    <div class="container header__inner">
-      <a class="brand" href="/" aria-label="Альганика — главная">
-        <img src="assets/logo.svg" width="300" height="134" alt="Альганика SPA">
-      </a>
-
-      <nav class="nav" id="site-nav" aria-label="Основная навигация">
-        <ul class="nav__list">
-          <li><a href="#catalog">Каталог</a></li>
-          <li><a href="#system">Специалистам</a></li>
-          <li><a href="#education">Обучение</a></li>
-          <li><a href="#partners">Партнёрам</a></li>
-          <li><a href="#contacts">Контакты</a></li>
-        </ul>
-        <div class="nav__mobile-contact">
-          <a href="tel:+78123154690">+7 812 315-46-90</a>
-          <a class="button button--primary" href="#request">Получить прайс</a>
-        </div>
-      </nav>
-
-      <div class="header__actions">
-        <a class="header__phone" href="tel:+78123154690">+7 812 315-46-90</a>
-        <a class="button button--small button--primary header__cta" href="#request">Получить прайс</a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
-          <span></span><span></span>
-        </button>
-      </div>
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="На главную"><img src="assets/alganika.svg" alt="Альганика"></a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="catalog.html">Каталог</a>
+      <a href="#" data-noop>Протоколы</a>
+      <a href="#" data-noop>Обучение</a>
+      <a href="#" data-noop>О бренде</a>
+      <a href="#" data-noop>Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <input class="search-input" aria-label="Поиск" placeholder="Найти средство" hidden>
+      <button type="button" data-search-toggle aria-label="Поиск"><svg><use href="#icon-search"></use></svg></button>
+      <button type="button" aria-label="Профиль"><svg><use href="#icon-user"></use></svg></button>
+      <button type="button" class="cart-button" aria-label="Корзина, товаров: 0"><svg><use href="#icon-bag"></use></svg><span>0</span></button>
     </div>
   </header>
 
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero__grid">
-        <div class="hero__content">
-          <p class="kicker">Профессиональная косметика · Санкт-Петербург</p>
-          <h1 id="hero-title">Система профессионального ухода на основе морских водорослей</h1>
-          <p class="hero__lead">Средства и протоколы для косметологов, массажистов и SPA-центров. Формулы на основе водорослей северных морей, российских глин и лечебных грязей.</p>
-          <div class="button-row">
-            <a class="button button--primary" href="#catalog">Открыть каталог</a>
-            <a class="button button--secondary" href="#request">Получить прайс</a>
-          </div>
-        </div>
-
-        <div class="product-module" aria-label="Профессиональная линия Альганика">
-          <div class="product-module__head">
-            <span>Профессиональная линия</span>
-            <span>01 / Система ухода</span>
-          </div>
-          <figure class="product-module__image">
-            <img src="assets/product-system.webp" width="850" height="480" alt="Гелевые альгинатные маски Альганика" fetchpriority="high">
-          </figure>
-          <dl class="formula-list">
-            <div><dt>01</dt><dd>Ламинария</dd></div>
-            <div><dt>02</dt><dd>Фукус</dd></div>
-            <div><dt>03</dt><dd>Лечебные грязи</dd></div>
-          </dl>
+  <main>
+    <section class="hero page-shell">
+      <div class="hero-copy">
+        <p class="overline">Профессиональная талассотерапия</p>
+        <h1>Море работает<br>на кожу</h1>
+        <p>Косметика для салонных процедур и домашнего ухода. Создаём в России с 2006 года.</p>
+        <div class="button-row">
+          <a class="primary" href="catalog.html">Найти средство <svg><use href="#icon-arrow"></use></svg></a>
+          <button type="button" class="secondary">Для специалистов</button>
         </div>
       </div>
-      <div class="container audience-line" aria-label="Основная аудитория">
-        <span>Для косметологов</span>
-        <span>Для массажистов</span>
-        <span>Для SPA-центров</span>
+      <div class="hero-visual"><img src="assets/hero-editorial.png" alt="Профессиональная косметика Альганика у моря"></div>
+    </section>
+
+    <section class="goals page-shell section">
+      <div class="section-heading centered"><p class="overline">Персональная программа</p><h2>С чего начать?</h2><p>Выберите цель — подберём средства и протокол ухода</p></div>
+      <div class="goal-grid" data-goals>
+        <button type="button" class="active" data-goal="Увлажнение"><span>01</span>Увлажнение</button>
+        <button type="button" data-goal="Лифтинг"><span>02</span>Лифтинг</button>
+        <button type="button" data-goal="Контуры тела"><span>03</span>Контуры тела</button>
+        <button type="button" data-goal="Восстановление"><span>04</span>Восстановление</button>
+      </div>
+      <div class="goal-result"><span>Вы выбрали: <strong data-selected-goal>Увлажнение</strong></span><a href="catalog.html">Показать подходящие средства <svg><use href="#icon-arrow"></use></svg></a></div>
+    </section>
+
+    <section class="programs page-shell section">
+      <div class="section-heading"><p class="overline">Готовые сочетания</p><h2>Программы ухода</h2><a href="catalog.html">Смотреть все <svg><use href="#icon-arrow"></use></svg></a></div>
+      <div class="program-grid">
+        <a href="catalog.html" class="program-card"><img src="assets/program-hydration.webp" alt="Увлажнение и комфорт"><span>Увлажнение и комфорт<small>7 средств</small></span></a>
+        <a href="catalog.html" class="program-card"><img src="assets/program-lifting.webp" alt="Лифтинг и упругость"><span>Лифтинг и упругость<small>8 средств</small></span></a>
+        <a href="catalog.html" class="program-card"><img src="assets/program-detox.webp" alt="Детокс и восстановление"><span>Детокс и восстановление<small>9 средств</small></span></a>
+        <a href="catalog.html" class="program-card"><img src="assets/program-contours.webp" alt="Контуры тела и дренаж"><span>Контуры тела и дренаж<small>6 средств</small></span></a>
       </div>
     </section>
 
-    <section class="section catalog" id="catalog" aria-labelledby="catalog-title">
-      <div class="container">
-        <header class="section-head">
-          <p class="section-index">01 / Каталог</p>
-          <div>
-            <h2 id="catalog-title">Решения для профессионального ухода</h2>
-            <p>Каталог сгруппирован по задачам специалиста — от базового ухода до аппаратных процедур.</p>
-          </div>
-        </header>
-
-        <div class="catalog-list">
-          <article class="catalog-row">
-            <span class="catalog-row__number">01</span>
-            <div class="catalog-row__body">
-              <h3>Лицо</h3>
-              <p>Линия «8 водорослей», альгинатные маски, тоники и средства для ежедневного ухода.</p>
-              <ul class="tag-list"><li>Маски</li><li>Тоники</li><li>Линии ухода</li></ul>
-            </div>
-            <a class="round-link" href="/spa-catalog/eight_algae" aria-label="Открыть каталог средств для лица">↗</a>
-          </article>
-
-          <article class="catalog-row">
-            <span class="catalog-row__number">02</span>
-            <div class="catalog-row__body">
-              <h3>Тело</h3>
-              <p>Составы для обёртываний, скрабы, моделирующие гели, кремы и массажные масла.</p>
-              <ul class="tag-list"><li>Обёртывания</li><li>Скрабы</li><li>Массаж</li></ul>
-            </div>
-            <a class="round-link" href="/spa-catalog/masks_for_wrapping" aria-label="Открыть каталог средств для тела">↗</a>
-          </article>
-
-          <article class="catalog-row">
-            <span class="catalog-row__number">03</span>
-            <div class="catalog-row__body">
-              <h3>Профессиональные процедуры</h3>
-              <p>Гели для аппаратной косметологии, парафанго и составы для комплексных программ.</p>
-              <ul class="tag-list"><li>Аппаратные методики</li><li>Парафанго</li></ul>
-            </div>
-            <a class="round-link" href="/spa-catalog/gels_for_physiotherapy" aria-label="Открыть каталог средств для процедур">↗</a>
-          </article>
-
-          <article class="catalog-row">
-            <span class="catalog-row__number">04</span>
-            <div class="catalog-row__body">
-              <h3>Расходные материалы</h3>
-              <p>Всё необходимое для проведения профессиональных SPA-процедур в салоне.</p>
-              <ul class="tag-list"><li>Одноразовые материалы</li><li>Аксессуары</li></ul>
-            </div>
-            <a class="round-link" href="/spa-catalog/consumables_for_the_spa_procedures" aria-label="Открыть каталог расходных материалов">↗</a>
-          </article>
-        </div>
-
-        <div class="section-action">
-          <a class="text-link" href="/spa-catalog">Перейти в полный каталог <span>→</span></a>
-        </div>
+    <section class="bestsellers page-shell section">
+      <div class="section-heading"><p class="overline">Выбор косметологов</p><h2>Популярно у специалистов</h2></div>
+      <div class="home-products">
+        <article class="product-card" data-product-id="443" data-product-name="Баттер с маслом жожоба и авокадо">
+          <button type="button" class="heart" data-like aria-label="Добавить в избранное"><svg><use href="#icon-heart"></use></svg></button>
+          <a class="product-photo" href="product.html"><img src="assets/product-443.jpg" alt="Баттер с маслом жожоба и авокадо"></a>
+          <div class="product-copy"><p class="eyebrow">Питание и мягкость кожи</p><h3>Баттер с маслом жожоба и авокадо</h3><p class="volume">200 мл</p><div class="card-bottom"><strong>1 350 ₽</strong><button type="button" class="quick-add" data-add-cart aria-label="Добавить в корзину"><svg><use href="#icon-bag"></use></svg></button></div></div>
+        </article>
+        <article class="product-card" data-product-id="297" data-product-name="Водорослевый массажный крем с хвойной пастой">
+          <button type="button" class="heart" data-like aria-label="Добавить в избранное"><svg><use href="#icon-heart"></use></svg></button>
+          <div class="product-photo"><img src="assets/product-297.jpg" alt="Водорослевый массажный крем с хвойной пастой"></div>
+          <div class="product-copy"><p class="eyebrow">Тонус и восстановление</p><h3>Водорослевый массажный крем с хвойной пастой</h3><p class="volume">500 мл</p><div class="card-bottom"><strong>1 650 ₽</strong><button type="button" class="quick-add" data-add-cart aria-label="Добавить в корзину"><svg><use href="#icon-bag"></use></svg></button></div></div>
+        </article>
+        <article class="product-card" data-product-id="299" data-product-name="Массажный крем с лавандой и розмарином">
+          <button type="button" class="heart" data-like aria-label="Добавить в избранное"><svg><use href="#icon-heart"></use></svg></button>
+          <div class="product-photo"><img src="assets/product-299.jpg" alt="Массажный крем с лавандой и розмарином"></div>
+          <div class="product-copy"><p class="eyebrow">Расслабление и уход</p><h3>Массажный крем с лавандой и розмарином</h3><p class="volume">500 мл</p><div class="card-bottom"><strong>1 450 ₽</strong><button type="button" class="quick-add" data-add-cart aria-label="Добавить в корзину"><svg><use href="#icon-bag"></use></svg></button></div></div>
+        </article>
+        <article class="product-card" data-product-id="440" data-product-name="Баттер с комплексом натуральных масел">
+          <button type="button" class="heart" data-like aria-label="Добавить в избранное"><svg><use href="#icon-heart"></use></svg></button>
+          <div class="product-photo"><img src="assets/product-440.jpg" alt="Баттер с комплексом натуральных масел"></div>
+          <div class="product-copy"><p class="eyebrow">Интенсивное питание</p><h3>Баттер с комплексом натуральных масел</h3><p class="volume">200 мл</p><div class="card-bottom"><strong>1 290 ₽</strong><button type="button" class="quick-add" data-add-cart aria-label="Добавить в корзину"><svg><use href="#icon-bag"></use></svg></button></div></div>
+        </article>
       </div>
     </section>
 
-    <section class="section ingredients" aria-labelledby="ingredients-title">
-      <div class="container">
-        <header class="section-head section-head--light">
-          <p class="section-index">02 / Основа формул</p>
-          <div>
-            <h2 id="ingredients-title">Сырьё с понятным происхождением</h2>
-            <p>Три базовых направления профессиональной программы Альганика.</p>
-          </div>
-        </header>
+    <section class="proof page-shell">
+      <div><strong>148</strong><span>эффективных средств</span></div><div><strong>230+</strong><span>городов России</span></div><div><strong>18 лет</strong><span>профессиональной практики</span></div><div><strong>20+</strong><span>протоколов процедур</span></div>
+    </section>
 
-        <div class="ingredient-grid">
-          <article class="ingredient">
-            <div class="ingredient__mark" aria-hidden="true">
-              <svg viewBox="0 0 80 80"><path d="M40 70V12M40 24c-11 2-18 9-20 20 11 0 18-5 20-14M40 37c12 1 20 8 22 19-12 0-20-5-22-14M40 49c-9 1-15 6-17 15 9 0 15-4 17-11"/></svg>
-            </div>
-            <p class="ingredient__code">ALGAE / 01</p>
-            <h3>Водоросли северных морей</h3>
-            <p>Ламинария и фукус, собранные в северных акваториях России, используются в составах для лица и тела.</p>
-          </article>
-          <article class="ingredient">
-            <div class="ingredient__mark" aria-hidden="true">
-              <svg viewBox="0 0 80 80"><path d="M14 60 32 20l12 23 9-13 13 30H14Z"/><path d="m26 60 13-16 10 16"/></svg>
-            </div>
-            <p class="ingredient__code">CLAY / 02</p>
-            <h3>Российские глины</h3>
-            <p>Голубая кембрийская и другие виды глин входят в состав масок, обёртываний и очищающих средств.</p>
-          </article>
-          <article class="ingredient">
-            <div class="ingredient__mark" aria-hidden="true">
-              <svg viewBox="0 0 80 80"><path d="M12 49c8-10 16-10 24 0s16 10 24 0 8-10 8-10"/><path d="M12 62c8-10 16-10 24 0s16 10 24 0 8-10 8-10"/><path d="M40 12c0 12-10 17-10 27a10 10 0 0 0 20 0c0-10-10-15-10-27Z"/></svg>
-            </div>
-            <p class="ingredient__code">MUD / 03</p>
-            <h3>Лечебные грязи</h3>
-            <p>Сестрорецкие и Хиловские грязи применяются в профессиональных составах для комплексных SPA-программ.</p>
-          </article>
-        </div>
+    <section class="how page-shell section">
+      <div class="section-heading centered"><p class="overline">От задачи к результату</p><h2>Как выбрать профессиональный уход</h2></div>
+      <div class="steps">
+        <div><strong>1</strong><h3>Определите задачу</h3><p>Выберите, что важно достичь для кожи клиента.</p></div>
+        <div><strong>2</strong><h3>Подберите средства</h3><p>Получите рекомендации по средствам и дозировкам.</p></div>
+        <div><strong>3</strong><h3>Применяйте и оценивайте</h3><p>Следуйте протоколу и фиксируйте результат.</p></div>
       </div>
     </section>
 
-    <section class="section system" id="system" aria-labelledby="system-title">
-      <div class="container system__grid">
-        <header>
-          <p class="section-index">03 / Специалистам</p>
-          <h2 id="system-title">Не отдельные продукты, а профессиональная система</h2>
-          <p>Средства можно сочетать в протоколах и адаптировать под задачи кабинета или салона.</p>
-          <a class="button button--secondary" href="/for_cosmetologists">Документация специалистам</a>
-        </header>
-        <ol class="system-list">
-          <li>
-            <span>01</span>
-            <div><h3>Протоколы процедур</h3><p>Готовые схемы и рекомендации по последовательности применения средств.</p></div>
-          </li>
-          <li>
-            <span>02</span>
-            <div><h3>Комбинация методик</h3><p>Подбор составов для ручных и аппаратных процедур в рамках профессиональных рекомендаций.</p></div>
-          </li>
-          <li>
-            <span>03</span>
-            <div><h3>Консультационная поддержка</h3><p>Помощь специалистов петербургского офиса и региональных представителей.</p></div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section education" id="education" aria-labelledby="education-title">
-      <div class="container">
-        <header class="section-head">
-          <p class="section-index">04 / Обучение</p>
-          <div>
-            <h2 id="education-title">Освойте работу с программой</h2>
-            <p>Три формата для знакомства с ассортиментом и профессиональными протоколами.</p>
-          </div>
-        </header>
-        <div class="education-grid">
-          <a class="education-item" href="/seminar">
-            <span class="education-item__meta">Очно · По расписанию</span>
-            <h3>Семинары Альганика</h3>
-            <p>Теория, демонстрация средств и разбор практических программ.</p>
-            <span class="education-item__arrow">→</span>
-          </a>
-          <a class="education-item" href="https://spatonika.ru/product/alganika" target="_blank" rel="noopener noreferrer">
-            <span class="education-item__meta">Online · Самостоятельно</span>
-            <h3>Курс Spatonika</h3>
-            <p>Применение средств Альганика практикующими косметологами и массажистами.</p>
-            <span class="education-item__arrow">↗</span>
-          </a>
-          <a class="education-item" href="https://russkoespa.ru" target="_blank" rel="noopener noreferrer">
-            <span class="education-item__meta">Москва · Учебный центр</span>
-            <h3>Русское SPA</h3>
-            <p>Очные и дистанционные программы для специалистов сферы красоты.</p>
-            <span class="education-item__arrow">↗</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section partners" id="partners" aria-labelledby="partners-title">
-      <div class="container partners__grid">
-        <div>
-          <p class="section-index">05 / Партнёрам</p>
-          <h2 id="partners-title">Представляйте Альганику в своём регионе</h2>
-        </div>
-        <div>
-          <p>Работаем с салонами, косметологами, дистрибьюторами и профильными учебными центрами. Предоставляем материалы, протоколы и консультационную поддержку.</p>
-          <div class="button-row">
-            <a class="button button--light" href="/partners">Условия партнёрства</a>
-            <a class="text-link text-link--light" href="mailto:spa@alganika.com">spa@alganika.com <span>↗</span></a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
-      <div class="container">
-        <header class="section-head">
-          <p class="section-index">06 / Контакты</p>
-          <div>
-            <h2 id="contacts-title">Офисы и консультации</h2>
-            <p>Заказы по России, обучение и вопросы по сотрудничеству.</p>
-          </div>
-        </header>
-
-        <div class="office-grid">
-          <article class="office">
-            <p class="office__city">Санкт-Петербург</p>
-            <h3>Центральный офис</h3>
-            <address>190013, Подъездной переулок, д. 3, помещение 1Н</address>
-            <p class="office__hours">Пн–Пт · 09:30–18:00</p>
-            <ul>
-              <li><a href="tel:+78123154690">+7 812 315-46-90</a></li>
-              <li><a href="tel:+78127154004">+7 812 715-40-04</a></li>
-              <li><a href="mailto:spa@alganika.com">spa@alganika.com</a></li>
-            </ul>
-          </article>
-          <article class="office">
-            <p class="office__city">Москва</p>
-            <h3>Офис, склад и учебный центр</h3>
-            <address>Кожевнический проезд, д. 3, этаж 1, офис 9</address>
-            <p class="office__hours">Пн–Пт · 09:00–18:00</p>
-            <ul>
-              <li><a href="tel:+79629003112">+7 962 900-31-12</a></li>
-              <li><a href="mailto:msk@alganika.com">msk@alganika.com</a></li>
-            </ul>
-          </article>
-        </div>
-        <a class="text-link contacts__all" href="/contacts">Все представители и офисы <span>→</span></a>
-      </div>
-    </section>
-
-    <section class="request" id="request" aria-labelledby="request-title">
-      <div class="container request__grid">
-        <div class="request__intro">
-          <p class="section-index">Запрос прайс-листа</p>
-          <h2 id="request-title">Расскажите, что вас интересует</h2>
-          <p>Подготовим актуальный прайс и направим его на указанную почту. Для срочного вопроса можно написать в WhatsApp.</p>
-          <a class="text-link" href="https://wa.me/79013154004" target="_blank" rel="noopener noreferrer">Написать в WhatsApp <span>↗</span></a>
-        </div>
-
-        <form class="request-form" id="price-form" novalidate>
-          <div class="field-grid">
-            <div class="field">
-              <label for="name">Имя <span>*</span></label>
-              <input id="name" name="name" type="text" autocomplete="name" required>
-              <small class="field__error" id="name-error"></small>
-            </div>
-            <div class="field">
-              <label for="company">Организация</label>
-              <input id="company" name="company" type="text" autocomplete="organization">
-              <small class="field__error" id="company-error"></small>
-            </div>
-            <div class="field">
-              <label for="phone">Телефон <span>*</span></label>
-              <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+7">
-              <small class="field__error" id="phone-error"></small>
-            </div>
-            <div class="field">
-              <label for="email">Email <span>*</span></label>
-              <input id="email" name="email" type="email" autocomplete="email" required>
-              <small class="field__error" id="email-error"></small>
-            </div>
-          </div>
-          <div class="field">
-            <label for="topic">Тема обращения</label>
-            <select id="topic" name="topic">
-              <option>Получить прайс-лист</option>
-              <option>Подбор профессиональной программы</option>
-              <option>Обучение</option>
-              <option>Партнёрство</option>
-            </select>
-          </div>
-          <div class="consent">
-            <input id="consent" name="consent" type="checkbox" required>
-            <label for="consent">Согласен(на) на обработку данных для ответа на обращение</label>
-          </div>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-          <button class="button button--primary" type="submit">Сформировать письмо</button>
-        </form>
-      </div>
+    <section class="expert page-shell section">
+      <div class="quote"><p>«Альганика — стабильное качество и работающие формулы. Клиенты видят результат, а процедуры комфортны и безопасны».</p><span>Мария П., косметолог-эстетист, Москва</span></div>
+      <div class="consult"><svg><use href="#icon-chat"></use></svg><div><h3>Нужна рекомендация эксперта?</h3><p>Поможем подобрать средства и составить протокол.</p></div><button type="button" class="secondary">Получить консультацию <svg><use href="#icon-arrow"></use></svg></button></div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__top">
-      <a class="brand brand--footer" href="#top" aria-label="Альганика — наверх">
-        <img src="assets/logo.svg" width="300" height="134" alt="Альганика SPA">
-      </a>
-      <p>Профессиональная косметика и протоколы для специалистов индустрии красоты.</p>
-      <div class="footer__links">
-        <a href="/spa-catalog">Каталог</a>
-        <a href="/for_cosmetologists">Специалистам</a>
-        <a href="/partners">Партнёрам</a>
-        <a href="/contacts">Контакты</a>
-      </div>
-    </div>
-    <div class="container footer__bottom">
-      <p>АЛЬГАНИКА® — зарегистрированный товарный знак ООО «Альганика»</p>
-      <p>© 2006–2026</p>
-    </div>
+  <footer>
+    <div><img src="assets/alganika.svg" alt="Альганика"><p>Профессиональная косметика для лица и тела на основе морских водорослей.</p></div>
+    <div><strong>Покупателям</strong><a href="catalog.html">Каталог</a><span>Доставка и оплата</span><span>Вопросы и ответы</span></div>
+    <div><strong>Специалистам</strong><span>Протоколы</span><span>Обучение</span><span>Партнёрство</span></div>
+    <div><strong>Контакты</strong><span>Санкт-Петербург</span><span>+7 (812) 315-46-90</span><span>spa@alganika.com</span></div>
   </footer>
-
-  <script src="js/main.js" defer></script>
+  <div class="toast" role="status" aria-live="polite" hidden><svg><use href="#icon-check"></use></svg><span></span></div>
+  <script src="script.js"></script>
 </body>
 </html>
